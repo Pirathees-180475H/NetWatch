@@ -1,0 +1,20 @@
+# --- Phase 1: collector ---
+psutil==7.2.2        # process names, connections, interface counters
+pywintrace==0.2.0    # ETW capture (imported as "etw")
+geoip2==5.4.0        # reads the MaxMind GeoLite2 .mmdb files
+pywin32==312         # Windows APIs: file descriptions, network names, mutex
+
+# --- Phase 2: dashboard ---
+PySide6-Essentials==6.12.1   # the Qt user interface
+pyqtgraph==0.14.0            # live and bar charts
+numpy==2.5.5                 # needed by pyqtgraph
+
+# --- Phases 4 and 5: reports, notifications, history import ---
+openpyxl==3.1.5      # Excel files
+reportlab==5.1.3     # PDF files
+win11toast==0.36.3   # Windows notifications
+dissect.esedb==3.18  # reads the history Windows keeps (SRUM)
+
+# --- Development ---
+pyinstaller==6.22.3  # builds the installed version
+pytest==9.2.0
